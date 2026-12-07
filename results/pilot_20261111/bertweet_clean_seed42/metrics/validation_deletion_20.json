@@ -1,0 +1,66 @@
+{
+  "n": 690,
+  "accuracy": 0.8057971014492754,
+  "macro_f1": 0.7285984337024034,
+  "positive_precision": 0.6266666666666667,
+  "positive_recall": 0.5465116279069767,
+  "positive_f1": 0.5838509316770186,
+  "per_class": [
+    {
+      "precision": 0.8555555555555555,
+      "recall": 0.8918918918918919,
+      "f1": 0.8733459357277883,
+      "support": 518
+    },
+    {
+      "precision": 0.6266666666666667,
+      "recall": 0.5465116279069767,
+      "f1": 0.5838509316770186,
+      "support": 172
+    }
+  ],
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      462,
+      56
+    ],
+    [
+      78,
+      94
+    ]
+  ],
+  "split": "validation",
+  "condition": "deletion_20",
+  "typo_type": "deletion",
+  "nominal_rate": 20,
+  "correction": "none",
+  "macro_f1_delta_from_clean": -0.060187218847294055,
+  "prediction_flip_rate": 0.08985507246376812,
+  "fraction_texts_changed": 0.9956521739130435,
+  "category_recall": {
+    "sarcasm": {
+      "support": 145,
+      "recall": 0.5517241379310345
+    },
+    "irony": {
+      "support": 27,
+      "recall": 0.5185185185185185
+    },
+    "satire": {
+      "support": 6,
+      "recall": 0.6666666666666666
+    },
+    "understatement": {
+      "support": 3,
+      "recall": 0.6666666666666666
+    },
+    "overstatement": {
+      "support": 5,
+      "recall": 0.0
+    },
+    "rhetorical_question": {
+      "support": 22,
+      "recall": 0.5909090909090909
+    }
+  }
+}

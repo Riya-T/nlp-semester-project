@@ -1,0 +1,19 @@
+{
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]",
+  "host": "clip13.umiacs.umd.edu",
+  "gpu": "NVIDIA RTX A6000",
+  "cuda": "12.8",
+  "slurm_job_id": "8364896",
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.11.0",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "sarcasm_data.py": "0a9d12c94d58db956934e32dae8b7933fea696686efcbfdb71dee821d8cfbaf2",
+    "check_model_runtime.py": "3b4305d6a7972139f1a64b77847cc5b4319bd41581ecd52b5849fc5c85835c06",
+    "train_sarcasm.py": "8d6034b087fb5c636754936ea34200c70cc48bb8e482035dc3383935746e5921"
+  }
+}

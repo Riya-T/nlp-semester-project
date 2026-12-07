@@ -1,0 +1,40 @@
+{
+  "n": 1400,
+  "accuracy": 0.7678571428571429,
+  "macro_f1": 0.59208885470205,
+  "positive_precision": 0.2775800711743772,
+  "positive_recall": 0.39,
+  "positive_f1": 0.32432432432432434,
+  "per_class": [
+    {
+      "precision": 0.8909740840035746,
+      "recall": 0.8308333333333333,
+      "f1": 0.8598533850797757,
+      "support": 1200
+    },
+    {
+      "precision": 0.2775800711743772,
+      "recall": 0.39,
+      "f1": 0.32432432432432434,
+      "support": 200
+    }
+  ],
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      997,
+      203
+    ],
+    [
+      122,
+      78
+    ]
+  ],
+  "split": "test",
+  "condition": "transposition_10",
+  "typo_type": "transposition",
+  "nominal_rate": 10,
+  "correction": "none",
+  "macro_f1_delta_from_clean": -0.01143768176578519,
+  "prediction_flip_rate": 0.04857142857142857,
+  "fraction_texts_changed": 0.47
+}

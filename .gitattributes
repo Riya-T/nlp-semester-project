@@ -1,0 +1,8 @@
+# Preserve hashes of source CSVs and archived experiment artifacts on checkout.
+/train/*.csv -text
+/test/*.csv -text
+/results/pilot_20261111/** -text
+# Python's CSV writer emits CRLF; these original archive bytes are intentional.
+/results/pilot_20261111/**/*.csv whitespace=cr-at-eol
+# Original training-script hashes were recorded with LF line endings.
+/scripts/*.py text eol=lf

@@ -1,0 +1,9 @@
+# Validated against the existing opsd-cu121 environment; do not modify that shared environment.
+torch==2.8.0
+transformers==4.57.1
+peft==0.17.1
+accelerate==1.11.0
+numpy==2.2.6
+# BERTweet tokenizer; install missing packages into this project's deps directory.
+nltk==3.9.1
+emoji==0.6.0

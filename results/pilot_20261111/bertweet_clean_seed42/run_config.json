@@ -1,0 +1,25 @@
+{
+  "model": "bertweet",
+  "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+  "data_root": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo",
+  "output_dir": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/runs/bertweet_clean_seed42",
+  "seed": 42,
+  "epochs": 3.0,
+  "max_length": 128,
+  "batch_size": 8,
+  "gradient_accumulation": 4,
+  "eval_batch_size": 32,
+  "learning_rate": 1e-05,
+  "max_steps": -1,
+  "smoke": false,
+  "model_id": "surrey-nlp/bertweet-base-finetuned-SARC-combined-DS",
+  "resolved_model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+  "label_mapping": {
+    "0": "not_sarcastic",
+    "1": "sarcastic"
+  },
+  "training_text": "clean only",
+  "correction": "none",
+  "lora": null,
+  "tokenizer_normalization": false
+}

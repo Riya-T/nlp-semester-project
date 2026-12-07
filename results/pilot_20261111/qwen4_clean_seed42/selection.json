@@ -1,0 +1,7 @@
+{
+  "best_checkpoint": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/runs/qwen4_clean_seed42/checkpoints/checkpoint-160",
+  "best_validation_macro_f1": 0.6872481869460113,
+  "global_step": 261,
+  "selection_data": "clean validation only",
+  "threshold": 0.5
+}

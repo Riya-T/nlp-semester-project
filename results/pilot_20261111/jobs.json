@@ -1,0 +1,56 @@
+[
+  {
+    "model": "bertweet",
+    "gpu": "rtx2080ti",
+    "job_id": "8364893",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=c723-bertweet",
+      "--gres=gpu:rtx2080ti:1",
+      "--chdir=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo",
+      "--output=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/logs/%x-%j.out",
+      "--error=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/logs/%x-%j.err",
+      "--open-mode=append",
+      "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo/scripts/run_scavenger.sbatch",
+      "bertweet"
+    ],
+    "retry_reason": "Set CUDA_HOME to existing CUDA 12.8.1; node-local temporary caches"
+  },
+  {
+    "model": "qwen17",
+    "gpu": "rtxa5000",
+    "job_id": "8364895",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=c723-qwen17",
+      "--gres=gpu:rtxa5000:1",
+      "--chdir=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo",
+      "--output=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/logs/%x-%j.out",
+      "--error=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/logs/%x-%j.err",
+      "--open-mode=append",
+      "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo/scripts/run_scavenger.sbatch",
+      "qwen17"
+    ],
+    "retry_reason": "Set CUDA_HOME to existing CUDA 12.8.1; node-local temporary caches"
+  },
+  {
+    "model": "qwen4",
+    "gpu": "rtxa6000",
+    "job_id": "8364896",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=c723-qwen4",
+      "--gres=gpu:rtxa6000:1",
+      "--chdir=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo",
+      "--output=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/logs/%x-%j.out",
+      "--error=/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/logs/%x-%j.err",
+      "--open-mode=append",
+      "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo/scripts/run_scavenger.sbatch",
+      "qwen4"
+    ],
+    "retry_reason": "Set CUDA_HOME to existing CUDA 12.8.1; node-local temporary caches"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "model": "qwen4",
+  "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "data_root": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/repo",
+  "output_dir": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/runs/qwen4_clean_seed42",
+  "seed": 42,
+  "epochs": 3.0,
+  "max_length": 128,
+  "batch_size": 2,
+  "gradient_accumulation": 16,
+  "eval_batch_size": 8,
+  "learning_rate": 0.0001,
+  "max_steps": -1,
+  "smoke": false,
+  "model_id": "Qwen/Qwen3-4B",
+  "resolved_model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "label_mapping": {
+    "0": "not_sarcastic",
+    "1": "sarcastic"
+  },
+  "training_text": "clean only",
+  "correction": "none",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "modules_to_save": [
+      "score"
+    ]
+  },
+  "tokenizer_normalization": null
+}
