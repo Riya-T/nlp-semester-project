@@ -1,0 +1,26 @@
+{
+  "protocol": "full_v1_corrected_loss",
+  "model": "qwen17",
+  "model_id": "Qwen/Qwen3-1.7B",
+  "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "dataset": "csc",
+  "context": "response",
+  "seed": 43,
+  "split_seed": 42,
+  "epochs": 3,
+  "max_length": 128,
+  "learning_rate": 0.0001,
+  "batch_size": 32,
+  "gradient_accumulation": 1,
+  "unadapted": false,
+  "loss": "sum CE divided by actual examples in the accumulation window",
+  "training_input": "clean only",
+  "selection": "clean validation macro-F1 only",
+  "source_sha256": {
+    "train_full.py": "d9cdd1b9b3cd525ef1dace0755111da1e576d57be9cfa63503a405e1a04d8cf1",
+    "classification_loss.py": "439453257c70af41e3b709acc6fead14e9f9ea620eda04d8bb21623d0b6b2694",
+    "full_data.py": "31fa538fa3dd92ad16ab4b6ebe5f5faa51f02b8cfb1666c7508908514e2be463",
+    "sarcasm_data.py": "0a9d12c94d58db956934e32dae8b7933fea696686efcbfdb71dee821d8cfbaf2"
+  },
+  "data_manifest_sha256": "33acbf437ccf78408cbd90ad3bab87c464f9475fbc0ea3ad104e3bf819fc73a1"
+}

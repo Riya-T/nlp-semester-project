@@ -6,3 +6,7 @@
 /results/pilot_20261111/**/*.csv whitespace=cr-at-eol
 # Original training-script hashes were recorded with LF line endings.
 /scripts/*.py text eol=lf
+/results/full_20261208/** -text
+# Preserve verbatim text fields and plotting-library SVG formatting in the archive.
+/results/full_20261208/**/*.csv whitespace=-blank-at-eol
+/results/full_20261208/**/*.svg whitespace=-blank-at-eol

@@ -1,0 +1,63 @@
+{
+  "status": "QWEN_ACCUMULATION_REGRESSION_PASS",
+  "cases": [
+    {
+      "microbatch_sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total_examples": 32,
+      "max_gradient_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "microbatch_sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1
+      ],
+      "total_examples": 29,
+      "max_gradient_abs_difference": 1.4901161193847656e-08
+    },
+    {
+      "microbatch_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total_examples": 32,
+      "max_gradient_abs_difference": 2.9802322387695312e-08
+    },
+    {
+      "microbatch_sizes": [
+        2,
+        1
+      ],
+      "total_examples": 3,
+      "max_gradient_abs_difference": 7.450580596923828e-08
+    }
+  ]
+}

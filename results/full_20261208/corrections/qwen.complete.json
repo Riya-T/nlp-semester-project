@@ -1,0 +1,7 @@
+{
+  "method": "qwen",
+  "count": 61934,
+  "elapsed_seconds": 306.248158327071,
+  "failures_this_session": 0,
+  "fallback_policy": "retain original input on generation failure; every fallback is recorded"
+}

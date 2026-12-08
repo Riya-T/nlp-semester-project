@@ -1,0 +1,17 @@
+{
+  "status": "all_saved_predictions_verified",
+  "configurations": 30,
+  "trained_configurations": 27,
+  "unadapted_baselines": 3,
+  "prediction_files": 2340,
+  "prediction_rows": 5039580,
+  "evaluation_conditions_per_configuration": 78,
+  "correction_failures": {
+    "symspell": 0,
+    "qwen": 0
+  },
+  "data_manifest_sha256": {
+    "isarc": "38d2867521ef76d603a51af557560b6d7efa7212fec7900c5493e24c3eb5d69f",
+    "csc": "33acbf437ccf78408cbd90ad3bab87c464f9475fbc0ea3ad104e3bf819fc73a1"
+  }
+}

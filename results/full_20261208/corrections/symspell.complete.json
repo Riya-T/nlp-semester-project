@@ -1,0 +1,7 @@
+{
+  "method": "symspell",
+  "count": 61934,
+  "elapsed_seconds": 6.625181968091056,
+  "failures_this_session": 0,
+  "fallback_policy": "retain original input on generation failure; every fallback is recorded"
+}

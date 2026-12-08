@@ -1,0 +1,10 @@
+{
+  "method": "symspell",
+  "input_sha256": "dd3fd1aac89af5778b90ab6dfb510d5a5fad57bf1672cfcb7be49cc8c7e5a006",
+  "model_path": null,
+  "system_prompt": null,
+  "label_access": false,
+  "version": "6.9.0",
+  "dictionary_sha256": "68e9dc81c7e73bd7310b57e516ecaea0d8b6387ff71344a57c04174650a407a7",
+  "policy": "single alphabetic token lookup; edit distance <=2; URLs, mentions, hashtags, punctuation preserved; known words unchanged"
+}

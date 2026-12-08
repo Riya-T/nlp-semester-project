@@ -1,10 +1,11 @@
-# Training and evaluation protocol
+# Historical November training protocol
 
-> This documents the completed November 2026 pilot. Its Qwen training path has a
-> confirmed loss-normalization bug. The original training code is retained to
-> match the archived source hashes; it has not been corrected or rerun. Read the
-> [known issue](reports/pilot_20261111.md#known-qwen-training-issue) before
-> launching further Qwen experiments.
+> The Qwen bug in this historical pipeline has been fixed in the
+> [complete December protocol](EXPERIMENTS.md), and all planned experiment
+> settings have been rerun. This file preserves the November setup for
+> provenance; use `scripts/train_full.py` and `scripts/run_full_suite.sh` for
+> current work. The [December report](reports/full_20261208.md) supersedes
+> the pilot comparisons.
 
 ## Data and split
 
@@ -145,15 +146,12 @@ sbatch --job-name=c723-bertweet --gres=gpu:rtx2080ti:1 \
 ```
 
 Historical Qwen runs used model arguments `qwen17` / `qwen4` and GPU requests
-`gpu:rtxa5000:1` / `gpu:rtxa6000:1`. Correct their loss normalization and validate
-it before submitting new runs. Give corrected runs new output directories and
-record the new implementation/version; do not resume the archived checkpoints.
+`gpu:rtxa5000:1` / `gpu:rtxa6000:1`. These historical commands reproduce the flawed Qwen pilot. Use the corrected
+December launcher for new runs; do not resume these archived Qwen checkpoints.
 
-## Proposal work still outstanding
+## Follow-up work completed in December
 
-- Correct Qwen normalization and repeat training/evaluation.
-- Run multiple seeds and report uncertainty before ranking configurations.
-- Add SymSpellPy and Qwen correction, including clean-input correction controls.
-- Add CSC after selecting intended versus perceived sarcasm, aggregating
-  repeated annotations, and checking response/context overlap across splits.
-- Add an unadapted BERTweet baseline and investigate training with noisy input.
+The corrected Qwen reruns, three training seeds, both spelling-correction
+methods, CSC aggregation/intensity/context experiments, and unadapted BERTweet
+controls are all included in the [complete experiment](reports/full_20261208.md).
+Training with noisy input remains an optional future extension, outside this matrix.

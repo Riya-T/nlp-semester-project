@@ -1,5 +1,9 @@
 # Archived pilot results: November 11–12, 2026
 
+> Historical archive: superseded by the [completed December experiment](../../reports/full_20261208.md).
+> The Qwen training fix, fresh runs, correction methods, and CSC study are complete
+> in that newer experiment. Statements below describe the original pilot only.
+
 **Qwen results are provisional:** these files precede correction of the confirmed
 gradient-accumulation normalization issue. No corrected Qwen training run is
 included. Read the [full report](../../reports/pilot_20261111.md).

@@ -1,72 +1,84 @@
 # Sarcasm detection under synthetic typos
 
-CMSC723 project studying how misspellings affect sarcasm detection, and whether
-spelling correction can recover performance.
+CMSC723 project evaluating sarcasm detection under insertion, deletion,
+substitution, and transposition noise, with and without spelling correction.
 
-The first pilot trained **BERTweet, Qwen3-1.7B, and Qwen3-4B on clean iSarcasmEval**,
-then evaluated the same held-out examples with insertion, deletion, substitution,
-and transposition noise at nominal 5%, 10%, and 20%. All three Scavenger jobs
-completed on November 11–12, 2026.
+**The December experiment is complete.** The Qwen training-loss bug is fixed,
+both Qwen models were trained afresh, and the complete matrix includes:
 
-> **Qwen results are provisional.** An audit confirmed a gradient-accumulation
-> loss-normalization issue in the Transformers 4.57.1 Qwen classification path.
-> The archived scripts and results preserve the original runs. The issue has
-> **not been fixed or rerun** in this repository update. See the
-> [experiment report](reports/pilot_20261111.md#known-qwen-training-issue)
-> before reusing the training setup or making model comparisons.
+- BERTweet, Qwen3-1.7B, and Qwen3-4B; three training seeds each.
+- iSarcasmEval and CSC, including response-only and response-plus-context CSC.
+- Original text and four error types at nominal 5%, 10%, and 20%.
+- No correction, SymSpell, and a fixed Qwen3-4B spelling corrector, including
+  correction of original input as a control.
+- Majority baselines, unadapted BERTweet controls, CSC intensity analysis,
+  validation category diagnostics, paired confidence intervals, and error analysis.
 
-## Clean test results
+There are **27 trained configurations + 3 unadapted controls**, **2,340
+evaluation prediction files**, and **5,039,580 prediction rows**. Every saved
+prediction was checked against source IDs/labels and its metrics recomputed.
+Experiments ran on the two B300 GPUs in allocation `8676061`.
 
-All models used the same 1,400 test examples: 1,200 non-sarcastic and 200 sarcastic.
-Scores below are on a 0–1 scale; precision, recall, and F1 refer to sarcasm.
+## Main clean-test results
 
-| Model | Macro-F1 | Accuracy | Precision | Recall | Sarcasm F1 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Majority baseline: always non-sarcastic | 0.4615 | 0.8571 | 0.0000 | 0.0000 | 0.0000 |
-| BERTweet, full fine-tuning | 0.6757 | 0.7921 | 0.3740 | 0.6750 | 0.4813 |
-| Qwen3-1.7B, LoRA **(provisional)** | 0.6035 | 0.7721 | 0.2927 | 0.4200 | 0.3450 |
-| Qwen3-4B, LoRA **(provisional)** | 0.6922 | 0.8100 | 0.4012 | 0.6700 | 0.5019 |
+Macro-F1, mean ± sample SD over training seeds 42, 43, and 44. No correction is
+applied in this table; all models train on original input only.
 
-The majority baseline gets high accuracy by missing every sarcastic example.
-Macro-F1 gives equal weight to the F1 of each class, making it more informative
-for this imbalanced test set. The Qwen training issue, different adaptation
-methods, and single training seed prevent a firm conclusion about model size.
+| Test setting | BERTweet | Qwen3-1.7B | Qwen3-4B |
+| --- | ---: | ---: | ---: |
+| iSarcasmEval | 0.6766 ± 0.0069 | 0.6017 ± 0.0305 | 0.6678 ± 0.0356 |
+| CSC: response only | 0.5457 ± 0.0070 | 0.5857 ± 0.0193 | 0.6084 ± 0.0053 |
+| CSC: response + context | 0.4096 ± 0.0004 | 0.4964 ± 0.0831 | 0.5478 ± 0.0589 |
 
-## What is included
+Qwen3-4B scores above 1.7B in these clean-test means. BERTweet and Qwen3-4B are
+close on iSarcasmEval; their paired clean-test difference interval includes zero.
+Spelling correction has small, mixed effects, and adding context reduces the
+clean CSC mean in this protocol. BERTweet with context almost always predicts
+non-sarcastic, so its flat noise curve reflects majority-like behavior rather
+than effective detection. See the report for supports, recall, and uncertainty.
 
-- [Training protocol and cluster instructions](TRAINING.md).
-- [Full experiment report](reports/pilot_20261111.md): split construction,
-  training versus testing, all noise conditions, interpretation, and limitations.
-- [Archived results](results/pilot_20261111/README.md): 78 prediction CSVs,
-  per-condition metrics, split manifests, training histories, and run metadata.
-- [Training pipeline](scripts/train_sarcasm.py),
-  [data preparation and metrics](scripts/sarcasm_data.py), and
-  [Scavenger launcher](scripts/run_scavenger.sbatch).
-- [Saved-result validator](scripts/verify_saved_results.py) and
-  [data tests](tests/test_sarcasm_data.py).
-- Existing clean and noisy CSVs in `train/` and `test/`, plus the original
-  `corrupt_datasets.py` generator. The pilot used the existing CSVs unchanged.
+![Robustness across nominal noise rates](results/full_20261208/analysis/robustness_by_rate.png)
 
-Model weights, optimizer checkpoints, environment dependencies, and caches remain
-on cluster storage and are excluded from Git. Archived absolute paths record the
-original cluster environment; they are not portable download locations.
+## Results and reproducibility
 
-## Check the results without a GPU
+- **[Full report](reports/full_20261208.md)** — training/testing logic, results,
+  correction effects, context, intensity, categories, uncertainty, and limitations.
+- **[Experiment protocol](EXPERIMENTS.md)** — split policies, hyperparameters,
+  loss fix, correction prompts, cluster setup, and reproducible commands.
+- **[Complete result archive](results/full_20261208/README.md)** — readable tables,
+  compressed predictions/corrections, manifests, training histories, and audits.
+- [Condition-level summary](results/full_20261208/analysis/summary_by_condition.csv)
+  and [paired confidence intervals](results/full_20261208/analysis/paired_bootstrap.csv).
+- [Corrected training/evaluation pipeline](scripts/train_full.py),
+  [accumulation-aware loss](scripts/classification_loss.py), and
+  [gradient regression check](scripts/check_accumulation.py).
 
-From the repository root, using Python 3.10 or later:
+Verify the published results without GPUs, model downloads, or third-party
+Python packages, from the repository root using Python 3.10+:
 
 ```bash
 python3 -m unittest discover -s tests -v
-python3 scripts/verify_saved_results.py
+python3 scripts/verify_full_archive.py
 ```
 
-The validator uses only Python's standard library. It checks artifact hashes,
-recreates the data split, verifies paired row IDs and labels, and recomputes
-metrics from every archived prediction CSV. It does not rerun model inference.
+Weights, optimizer checkpoints, downloaded base models, and package caches stay
+on cluster storage. The archive reproduces metric calculations; fresh inference
+requires the saved model weights. Cluster paths in metadata record provenance.
 
-## Remaining proposal work
+## Interpretation limits
 
-Correct and rerun Qwen training before final comparisons. Further experiments
-include SymSpellPy and Qwen spelling correction, CSC intensity/context analysis,
-multiple training seeds, and an unadapted BERTweet baseline. These experiments
-are **not included** in the reported pilot results.
+CSC labels use the speaker's intended-sarcasm rating (1–3 negative, 4–6 positive),
+with context-disjoint splits. Perceived-sarcasm evaluation is a secondary
+diagnostic. The supplied iSarcasmEval test CSV lacks category labels, so category
+results use validation and are explicitly not an independent category test.
+Three training seeds share one fixed split and one noise realization.
+
+## Historical pilot
+
+The [November report](reports/pilot_20261111.md),
+[historical protocol](TRAINING.md), and
+[pilot archive](results/pilot_20261111/README.md) retain the original results,
+including the flawed Qwen runs, for provenance. They are superseded by the
+corrected December experiment above. The original `train_sarcasm.py` and
+`run_scavenger.sbatch` describe that historical pipeline; use the corrected
+pipeline in `EXPERIMENTS.md` for new experiments.

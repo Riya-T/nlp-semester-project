@@ -1,0 +1,272 @@
+[
+  {
+    "name": "isarc_response_qwen17_seed42",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_qwen4_seed42",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_bertweet_seed42",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_qwen17_seed42",
+    "dataset": "csc",
+    "context": "response",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_qwen4_seed42",
+    "dataset": "csc",
+    "context": "response",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_bertweet_seed42",
+    "dataset": "csc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_qwen17_seed42",
+    "dataset": "csc",
+    "context": "context",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_qwen4_seed42",
+    "dataset": "csc",
+    "context": "context",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_bertweet_seed42",
+    "dataset": "csc",
+    "context": "context",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 42,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_qwen17_seed43",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_qwen4_seed43",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_bertweet_seed43",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_qwen17_seed43",
+    "dataset": "csc",
+    "context": "response",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_qwen4_seed43",
+    "dataset": "csc",
+    "context": "response",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_bertweet_seed43",
+    "dataset": "csc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_qwen17_seed43",
+    "dataset": "csc",
+    "context": "context",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_qwen4_seed43",
+    "dataset": "csc",
+    "context": "context",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_bertweet_seed43",
+    "dataset": "csc",
+    "context": "context",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 43,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_qwen17_seed44",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_qwen4_seed44",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_bertweet_seed44",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_qwen17_seed44",
+    "dataset": "csc",
+    "context": "response",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_qwen4_seed44",
+    "dataset": "csc",
+    "context": "response",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "csc_response_bertweet_seed44",
+    "dataset": "csc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_qwen17_seed44",
+    "dataset": "csc",
+    "context": "context",
+    "model": "qwen17",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_qwen4_seed44",
+    "dataset": "csc",
+    "context": "context",
+    "model": "qwen4",
+    "model_path": "/fs/cml-projects/opsd_analysis/OPSD_JX/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "csc_context_bertweet_seed44",
+    "dataset": "csc",
+    "context": "context",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 44,
+    "unadapted": false
+  },
+  {
+    "name": "isarc_response_bertweet_seed42_unadapted",
+    "dataset": "isarc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 42,
+    "unadapted": true
+  },
+  {
+    "name": "csc_response_bertweet_seed42_unadapted",
+    "dataset": "csc",
+    "context": "response",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 42,
+    "unadapted": true
+  },
+  {
+    "name": "csc_context_bertweet_seed42_unadapted",
+    "dataset": "csc",
+    "context": "context",
+    "model": "bertweet",
+    "model_path": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/cache/huggingface/hub/models--surrey-nlp--bertweet-base-finetuned-SARC-combined-DS/snapshots/0f4d23dd18a4bcf06e05d6af6e0ab85d9ce3cd36",
+    "seed": 42,
+    "unadapted": true
+  }
+]

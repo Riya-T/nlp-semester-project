@@ -1,0 +1,10 @@
+{
+  "seed": 20261208,
+  "draws": 2000,
+  "interval": "unadjusted 95% percentile; exploratory, no multiple-comparison correction",
+  "isarc_unit": "normalized clean text; duplicate text rows resampled together",
+  "csc_unit": "normalized context text; all responses and repeated annotations-derived groups in context resampled together",
+  "pairing": "same resampled units for both systems, all 3 training seeds, and all compared conditions",
+  "uncertainty": "held-out sampling conditional on these fitted models and this fixed noise realization; not a confidence interval over all possible training seeds",
+  "contrasts": 36
+}

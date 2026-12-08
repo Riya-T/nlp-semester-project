@@ -1,0 +1,13 @@
+{
+  "training_metrics": {
+    "train_runtime": 121.5247,
+    "train_samples_per_second": 68.134,
+    "train_steps_per_second": 2.148,
+    "train_loss": 0.37990184624989826,
+    "epoch": 3.0
+  },
+  "best_checkpoint": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/full_20261208/runs/isarc_response_qwen4_seed42/checkpoints/checkpoint-160",
+  "best_validation_macro_f1": 0.6820823452800747,
+  "global_step": 261,
+  "trainable_parameters": 33035264
+}

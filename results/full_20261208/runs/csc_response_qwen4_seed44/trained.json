@@ -1,0 +1,13 @@
+{
+  "training_metrics": {
+    "train_runtime": 50.3333,
+    "train_samples_per_second": 75.099,
+    "train_steps_per_second": 2.384,
+    "train_loss": 0.4492730657259623,
+    "epoch": 3.0
+  },
+  "best_checkpoint": "/fs/cml-projects/opsd_analysis/cmsc723_jxu0818/full_20261208/runs/csc_response_qwen4_seed44/checkpoints/checkpoint-120",
+  "best_validation_macro_f1": 0.5607104023196811,
+  "global_step": 120,
+  "trainable_parameters": 33035264
+}

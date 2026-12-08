@@ -1,0 +1,23 @@
+{
+  "status": "natural_order_reproduces_selected_checkpoint",
+  "selected_validation_macro_f1": 0.6473565570936648,
+  "natural_order_macro_f1": 0.6473565570936648,
+  "deduplicated_order_macro_f1": 0.6527777777777778,
+  "natural_batch_size": 128,
+  "precision": "bfloat16",
+  "different_predictions": [
+    {
+      "id": "csc_train_104_1036",
+      "label": 1,
+      "natural_batch_probability": 0.5,
+      "deduplicated_batch_probability": 0.501953125,
+      "natural_batch_prediction": 0,
+      "deduplicated_batch_prediction": 1
+    }
+  ],
+  "max_absolute_probability_difference": 0.002069443464279175,
+  "checkpoint_sha256": {
+    "adapter_model.safetensors": "026a3903f24ff67c85ccf0f0b0e19eac94dc98a515fb4db6ad4b6fe152a852d5"
+  },
+  "interpretation": "BF16 batch-shape sensitivity near decision boundary; best checkpoint reproduced under original validation order"
+}

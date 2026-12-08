@@ -1,0 +1,32 @@
+{
+  "isarc": {
+    "train": 2760,
+    "validation": 690,
+    "test": 1400
+  },
+  "csc": {
+    "train": 1260,
+    "validation": 300,
+    "test": 5116
+  },
+  "csc_contexts": {
+    "train": 21,
+    "validation": 5,
+    "test": 45
+  },
+  "csc_class_counts": {
+    "train": {
+      "0": 894,
+      "1": 366
+    },
+    "validation": {
+      "0": 206,
+      "1": 94
+    },
+    "test": {
+      "0": 3537,
+      "1": 1579
+    }
+  },
+  "unique_correction_texts": 61934
+}
