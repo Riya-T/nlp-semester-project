@@ -4,9 +4,12 @@
 > The Qwen training fix, fresh runs, correction methods, and CSC study are complete
 > in that newer experiment. Statements below describe the original pilot only.
 
-**Qwen results are provisional:** these files precede correction of the confirmed
-gradient-accumulation normalization issue. No corrected Qwen training run is
-included. Read the [full report](../../reports/pilot_20261111.md).
+**These historical Qwen results remain provisional:** this November archive
+preserves runs from before the gradient-accumulation normalization fix.
+The fix and fresh training are complete; corrected results are in the
+[December archive](../full_20261208/README.md) and
+[final report](../../reports/full_20261208.md). The
+[pilot report](../../reports/pilot_20261111.md) explains the original issue.
 
 The three run directories are `bertweet_clean_seed42`, `qwen17_clean_seed42`, and
 `qwen4_clean_seed42`. Each contains verbatim copies of the original lightweight
